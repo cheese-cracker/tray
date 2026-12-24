@@ -1,0 +1,1 @@
+- **Rename the demo recording to match its picture** — renamed docs/tray.cast to docs/demo.cast beside docs/demo.svg <!-- id:rename-the-demo-recording-to-match-its -->
